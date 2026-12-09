@@ -23,3 +23,8 @@ __pycache__/
 *.log
 .env
 .env.*
+
+# sparseview build and default render output
+/bin/sparseview
+/src/*.o
+/comparison.png
